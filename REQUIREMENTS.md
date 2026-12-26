@@ -24,5 +24,5 @@
 ## How I checked Bob's work
 
 - In Bob's plan, I checked that every one of my five weak spots had its own step (discounts, form text, account lookups, emails and outside links), and that no step deleted, skipped or weakened a test. I also read the three points Bob had assumed and kept them as written.
-- I said no to [any edit Bob proposed to tests/, assistant/model.py or assistant/crm.py]. 
+- I said no to nothing in the code, because every change matched a plan step. I did cancel one command that would have marked all of PLAN.md as done before I had checked it.
 - The tests said 9 passed, where before the fix they said 5 failed, 4 passed. No test can prove the sales-only chat rule, because the pretend AI ignores instructions, so that one rests on the TEAM_INSTRUCTIONS wording.
